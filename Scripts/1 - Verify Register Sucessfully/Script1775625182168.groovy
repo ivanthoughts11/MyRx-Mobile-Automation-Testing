@@ -19,6 +19,8 @@ import org.openqa.selenium.Keys as Keys
 
 Mobile.startApplication('C:\\Users\\ivanb\\Downloads\\MyRx.v1.7.apk', true)
 
+Mobile.tap(findTestObject('Pharmacy Login/android.widget.Button - OK'), 0)
+
 Mobile.sendKeys(findTestObject('Pharmacy Login/android.widget.EditText - Pharmacy ID'), '1001250')
 
 Mobile.tap(findTestObject('Pharmacy Login/android.widget.TextView - SUBMIT'), 0)
@@ -38,12 +40,13 @@ Mobile.sendKeys(findTestObject('Object Repository/Registration Page/android.widg
 Mobile.sendKeys(findTestObject('Object Repository/Registration Page/android.widget.EditText - Choose a username (4-16 characters)'), 
     'bantest')
 
-Mobile.sendKeys(findTestObject('Registration Page/android.widget.EditText - Password'), '1Qs6YU4nMB4tIjyx6VauKQ==', FailureHandling.STOP_ON_FAILURE)
+Mobile.hideKeyboard()
 
-Mobile.sendKeys(findTestObject('Registration Page/android.widget.EditText - Re-enter your password'), '1Qs6YU4nMB4tIjyx6VauKQ==', 
-    FailureHandling.STOP_ON_FAILURE)
+Mobile.setEncryptedText(findTestObject('Registration Page/android.widget.EditText - Create a strong password'), '1Qs6YU4nMB4tIjyx6VauKQ==', 
+    0)
+
+Mobile.setEncryptedText(findTestObject('Registration Page/android.widget.EditText - Re-enter your password'), '1Qs6YU4nMB4tIjyx6VauKQ==', 
+    0)
 
 Mobile.tap(findTestObject('Registration Page/android.widget.TextView - Create Account'), 0)
-
-Mobile.closeApplication()
 
