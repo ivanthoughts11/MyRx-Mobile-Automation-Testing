@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>Verify Incorrect Login Successfully</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>bdc2f7b0-4d38-4183-9cac-c290131d1495</testCaseGuid>
-</TestCaseEntity>
