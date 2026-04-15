@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
    <description></description>
-   <name>1 - Verify Register Sucessfully</name>
+   <name>Verify Empty Login Sucessfully</name>
    <tag></tag>
    <comment></comment>
    <recordOption>OTHER</recordOption>
-   <testCaseGuid>3f27a8c8-0350-4979-8c8d-6d7efbc3ab6c</testCaseGuid>
+   <testCaseGuid>44761a29-3b93-40ae-85a2-746554732022</testCaseGuid>
 </TestCaseEntity>
