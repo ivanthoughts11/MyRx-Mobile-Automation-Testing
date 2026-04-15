@@ -15,21 +15,21 @@
       <guid>5bafa410-257d-4c56-a8ce-3aa29def65e3</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/Verify Empty Login Sucessfully</testCaseId>
+      <testCaseId>Test Cases/Login Page/Verify Empty Login Sucessfully</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>052b2249-99dd-467e-a3f2-5466e68e46ca</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/Verify Incorrect Login Successfully</testCaseId>
+      <testCaseId>Test Cases/Login Page/Verify Incorrect Login Successfully</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>115f9981-b487-4900-aeaf-e8382629f65b</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/Verify Correct Login Sucessfully</testCaseId>
+      <testCaseId>Test Cases/Login Page/Verify Correct Login Sucessfully</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
 </TestSuiteEntity>
