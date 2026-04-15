@@ -1,73 +1,66 @@
 [38;5;112m[Appium][0m Welcome to Appium v3.2.2
 [38;5;112m[Appium][0m Non-default server args:
-[38;5;112m[Appium][0m { basePath: [32m'/wd/hub'[39m, loglevel: [32m'info'[39m, port: [33m54869[39m }
+[38;5;112m[Appium][0m { basePath: [32m'/wd/hub'[39m, loglevel: [32m'info'[39m, port: [33m59586[39m }
 [38;5;112m[Appium][0m Attempting to load driver uiautomator2...
-[38;5;112m[Appium][0m Appium REST http interface listener started on http://0.0.0.0:54869/wd/hub
+[38;5;112m[Appium][0m Appium REST http interface listener started on http://0.0.0.0:59586/wd/hub
 [38;5;112m[Appium][0m You can provide the following URLs in your client code to connect to this server:
-	http://192.168.0.155:54869/wd/hub
-	http://127.0.0.1:54869/wd/hub (only accessible from the same host)
+	http://192.168.0.155:59586/wd/hub
+	http://127.0.0.1:59586/wd/hub (only accessible from the same host)
 [38;5;112m[Appium][0m Available drivers:
 [38;5;112m[Appium][0m   - uiautomator2@7.1.0 (automationName 'UiAutomator2')
 [38;5;112m[Appium][0m No plugins have been installed. Use the "appium plugin" command to install the one(s) you want to use.
 [38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/status[39m [90m[39m
-[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/status [39m[32m200[39m [90m11 ms - 110[39m
+[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/status [39m[32m200[39m [90m6 ms - 110[39m
 [38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/status[39m [90m[39m
 [38;5;86m[HTTP][0m [37m<-- GET /wd/hub/status [39m[32m200[39m [90m3 ms - 110[39m
-[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session[39m [90m{"capabilities":{"firstMatch":[{"appium:autoGrantPermissions":true,"appium:automationName":"uiautomator2","appium:deviceName":"emulator-5554 (sdk_gphone16k_x86_64 - Android 17)","appium:newCommandTimeout":1800,"appium:platformVersion":"17","appium:systemPort":8210,"appium:udid":"emulator-5554","platformName":"ANDROID"}]},"desiredCapabilities":{"appium:autoGrantPermissions":true,"appium:automationName":"uiautomator2","appium:deviceName":"emulator-5554 (sdk_gphone16k_x86_64 - Android 17)","appium:newCommandTimeout":1800,"appium:platformVersion":"17","appium:systemPort":8210,"appium:udid":"emulator-5554","platformName":"ANDROID"}}[39m
+[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session[39m [90m{"capabilities":{"firstMatch":[{"appium:autoGrantPermissions":true,"appium:automationName":"uiautomator2","appium:deviceName":"emulator-5554 (sdk_gphone16k_x86_64 - Android 17)","appium:newCommandTimeout":1800,"appium:platformVersion":"17","appium:systemPort":8229,"appium:udid":"emulator-5554","platformName":"ANDROID"}]},"desiredCapabilities":{"appium:autoGrantPermissions":true,"appium:automationName":"uiautomator2","appium:deviceName":"emulator-5554 (sdk_gphone16k_x86_64 - Android 17)","appium:newCommandTimeout":1800,"appium:platformVersion":"17","appium:systemPort":8229,"appium:udid":"emulator-5554","platformName":"ANDROID"}}[39m
 [38;5;123m[BaseDriver][0m The following arguments are not known and will be ignored: desiredCapabilities
 [38;5;112m[Appium][0m Attempting to find matching driver for automationName 'uiautomator2' and platformName 'ANDROID'
 [38;5;112m[Appium][0m The 'uiautomator2' driver was installed and matched caps.
 [38;5;112m[Appium][0m Will require it at C:\Users\ivanb\.appium\node_modules\appium-uiautomator2-driver
-[38;5;150m[AppiumDriver@e1e5][0m Appium v3.2.2 creating new AndroidUiautomator2Driver (v7.1.0) session
-[38;5;150m[AppiumDriver@e1e5][0m Checking BaseDriver versions for Appium and AndroidUiautomator2Driver
-[38;5;150m[AppiumDriver@e1e5][0m Appium's BaseDriver version is 10.2.2
-[38;5;150m[AppiumDriver@e1e5][0m AndroidUiautomator2Driver's BaseDriver version is 10.2.2
-[38;5;36m[82615cf7][0m[38;5;-65m[AndroidUiautomator2Driver@a4fa][0m Session created with session id: 82615cf7-bc51-4ddf-88dc-1e2d2a669923
-[38;5;36m[82615cf7][0m[38;5;229m[ADB][0m Found 1 'build-tools' folders under 'C:\Users\ivanb\.katalon\tools\android_sdk' (newest first):
-[38;5;36m[82615cf7][0m[38;5;229m[ADB][0m     C:\Users\ivanb\.katalon\tools\android_sdk\build-tools\29.0.3
-[38;5;36m[82615cf7][0m[38;5;229m[ADB][0m Using 'adb.exe' from 'C:\Users\ivanb\.katalon\tools\android_sdk\platform-tools\adb.exe'
-[38;5;36m[82615cf7][0m[38;5;-65m[AndroidUiautomator2Driver@a4fa][0m Retrieving device list
-[38;5;36m[82615cf7][0m[38;5;-65m[AndroidUiautomator2Driver@a4fa][0m Using device: emulator-5554
-[38;5;36m[82615cf7][0m[38;5;229m[ADB][0m Using 'adb.exe' from 'C:\Users\ivanb\.katalon\tools\android_sdk\platform-tools\adb.exe'
-[38;5;36m[82615cf7][0m[38;5;-65m[AndroidUiautomator2Driver@a4fa][0m Neither 'app' nor 'appPackage' was set. Starting UiAutomator2 without the target application
-[38;5;36m[82615cf7][0m[38;5;229m[ADB][0m Getting device platform version
-[38;5;36m[82615cf7][0m[38;5;-65m[AndroidUiautomator2Driver@a4fa][0m Relaxing hidden api policy
-[38;5;36m[82615cf7][0m[38;5;229m[ADB][0m Using 'aapt2.exe' from 'C:\Users\ivanb\.katalon\tools\android_sdk\build-tools\29.0.3\aapt2.exe'
-[38;5;36m[82615cf7][0m[38;5;-65m[AndroidUiautomator2Driver@a4fa][0m Server packages are not going to be (re)installed
-[38;5;36m[82615cf7][0m[38;5;229m[ADB][0m Adding packages ["io.appium.settings","io.appium.uiautomator2.server","io.appium.uiautomator2.server.test"] to Doze whitelist
-[38;5;36m[82615cf7][0m[38;5;-65m[AndroidUiautomator2Driver@a4fa][0m Starting UIAutomator2 server 9.11.1
-[38;5;36m[82615cf7][0m[38;5;-65m[AndroidUiautomator2Driver@a4fa][0m Using UIAutomator2 server from 'C:\Users\ivanb\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-v9.11.1.apk' and test from 'C:\Users\ivanb\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-debug-androidTest.apk'
-[38;5;36m[82615cf7][0m[38;5;-65m[AndroidUiautomator2Driver@a4fa][0m Waiting up to 30000ms for UiAutomator2 to be online...
-[38;5;36m[82615cf7][0m[38;5;-65m[AndroidUiautomator2Driver@a4fa][0m socket hang up
-[38;5;36m[82615cf7][0m[38;5;-65m[AndroidUiautomator2Driver@a4fa][0m socket hang up
-[38;5;36m[82615cf7][0m[38;5;-65m[AndroidUiautomator2Driver@a4fa][0m socket hang up
-[38;5;36m[82615cf7][0m[38;5;-65m[AndroidUiautomator2Driver@a4fa][0m socket hang up
-[38;5;36m[82615cf7][0m[38;5;-65m[AndroidUiautomator2Driver@a4fa][0m Determined the downstream protocol as 'W3C'
-[38;5;36m[82615cf7][0m[38;5;-65m[AndroidUiautomator2Driver@a4fa][0m Screen already unlocked, doing nothing
-[38;5;36m[82615cf7][0m[38;5;150m[AppiumDriver@e1e5][0m New AndroidUiautomator2Driver session created successfully, session 82615cf7-bc51-4ddf-88dc-1e2d2a669923 added to master session list
-[38;5;36m[82615cf7][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session [39m[32m200[39m [90m6847 ms - 1003[39m
+[38;5;161m[AppiumDriver@720d][0m Appium v3.2.2 creating new AndroidUiautomator2Driver (v7.1.0) session
+[38;5;161m[AppiumDriver@720d][0m Checking BaseDriver versions for Appium and AndroidUiautomator2Driver
+[38;5;161m[AppiumDriver@720d][0m Appium's BaseDriver version is 10.2.2
+[38;5;161m[AppiumDriver@720d][0m AndroidUiautomator2Driver's BaseDriver version is 10.2.2
+[38;5;42m[acfa6b41][0m[38;5;-67m[AndroidUiautomator2Driver@9b2a][0m Session created with session id: acfa6b41-34f6-4511-a2ad-63b4e3b16f30
+[38;5;42m[acfa6b41][0m[38;5;229m[ADB][0m Found 1 'build-tools' folders under 'C:\Users\ivanb\.katalon\tools\android_sdk' (newest first):
+[38;5;42m[acfa6b41][0m[38;5;229m[ADB][0m     C:\Users\ivanb\.katalon\tools\android_sdk\build-tools\29.0.3
+[38;5;42m[acfa6b41][0m[38;5;229m[ADB][0m Using 'adb.exe' from 'C:\Users\ivanb\.katalon\tools\android_sdk\platform-tools\adb.exe'
+[38;5;42m[acfa6b41][0m[38;5;-67m[AndroidUiautomator2Driver@9b2a][0m Retrieving device list
+[38;5;42m[acfa6b41][0m[38;5;-67m[AndroidUiautomator2Driver@9b2a][0m Using device: emulator-5554
+[38;5;42m[acfa6b41][0m[38;5;229m[ADB][0m Using 'adb.exe' from 'C:\Users\ivanb\.katalon\tools\android_sdk\platform-tools\adb.exe'
+[38;5;42m[acfa6b41][0m[38;5;-67m[AndroidUiautomator2Driver@9b2a][0m Neither 'app' nor 'appPackage' was set. Starting UiAutomator2 without the target application
+[38;5;42m[acfa6b41][0m[38;5;229m[ADB][0m Getting device platform version
+[38;5;42m[acfa6b41][0m[38;5;-67m[AndroidUiautomator2Driver@9b2a][0m Relaxing hidden api policy
+[38;5;42m[acfa6b41][0m[38;5;229m[ADB][0m Using 'aapt2.exe' from 'C:\Users\ivanb\.katalon\tools\android_sdk\build-tools\29.0.3\aapt2.exe'
+[38;5;42m[acfa6b41][0m[38;5;-67m[AndroidUiautomator2Driver@9b2a][0m Server packages are not going to be (re)installed
+[38;5;42m[acfa6b41][0m[38;5;229m[ADB][0m Adding packages ["io.appium.settings","io.appium.uiautomator2.server","io.appium.uiautomator2.server.test"] to Doze whitelist
+[38;5;42m[acfa6b41][0m[38;5;-67m[AndroidUiautomator2Driver@9b2a][0m Starting UIAutomator2 server 9.11.1
+[38;5;42m[acfa6b41][0m[38;5;-67m[AndroidUiautomator2Driver@9b2a][0m Using UIAutomator2 server from 'C:\Users\ivanb\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-v9.11.1.apk' and test from 'C:\Users\ivanb\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-debug-androidTest.apk'
+[38;5;42m[acfa6b41][0m[38;5;-67m[AndroidUiautomator2Driver@9b2a][0m Waiting up to 30000ms for UiAutomator2 to be online...
+[38;5;42m[acfa6b41][0m[38;5;-67m[AndroidUiautomator2Driver@9b2a][0m socket hang up
+[38;5;42m[acfa6b41][0m[38;5;-67m[AndroidUiautomator2Driver@9b2a][0m socket hang up
+[38;5;42m[acfa6b41][0m[38;5;-67m[AndroidUiautomator2Driver@9b2a][0m Determined the downstream protocol as 'W3C'
+[38;5;42m[acfa6b41][0m[38;5;-67m[AndroidUiautomator2Driver@9b2a][0m Screen already unlocked, doing nothing
+[38;5;42m[acfa6b41][0m[38;5;161m[AppiumDriver@720d][0m New AndroidUiautomator2Driver session created successfully, session acfa6b41-34f6-4511-a2ad-63b4e3b16f30 added to master session list
+[38;5;42m[acfa6b41][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session [39m[32m200[39m [90m4045 ms - 1004[39m
 [38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/status[39m [90m[39m
 [38;5;86m[HTTP][0m [37m<-- GET /status [39m[33m404[39m [90m9 ms - 3095[39m
-[38;5;36m[82615cf7][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/82615cf7-bc51-4ddf-88dc-1e2d2a669923/timeouts[39m [90m{"implicit":60000}[39m
-[38;5;36m[82615cf7][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/82615cf7-bc51-4ddf-88dc-1e2d2a669923/timeouts [39m[32m200[39m [90m5 ms - 14[39m
-[38;5;36m[82615cf7][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/82615cf7-bc51-4ddf-88dc-1e2d2a669923/execute/sync[39m [90m{"script":"mobile: getSystemBars","args":[]}[39m
-[38;5;36m[82615cf7][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/82615cf7-bc51-4ddf-88dc-1e2d2a669923/execute/sync [39m[32m200[39m [90m82 ms - 151[39m
-[38;5;36m[82615cf7][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/82615cf7-bc51-4ddf-88dc-1e2d2a669923/execute/sync[39m [90m{"script":"mobile: activateApp","args":[{"appId":"com.myrx","bundleId":"com.myrx"}]}[39m
-[38;5;36m[82615cf7][0m[38;5;123m[BaseDriver][0m The following arguments are not known and will be ignored: bundleId
-[38;5;36m[82615cf7][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/82615cf7-bc51-4ddf-88dc-1e2d2a669923/execute/sync [39m[32m200[39m [90m190 ms - 14[39m
-[38;5;36m[82615cf7][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/82615cf7-bc51-4ddf-88dc-1e2d2a669923/source[39m [90m{}[39m
-[38;5;36m[82615cf7][0m[38;5;-65m[AndroidUiautomator2Driver@a4fa][0m Driver proxy active, passing request on via HTTP proxy
-[38;5;36m[82615cf7][0m[38;5;-65m[AndroidUiautomator2Driver@a4fa][0m Replacing sessionId ac03fd84-5215-4ded-88db-2b08fd9aa4d2 with 82615cf7-bc51-4ddf-88dc-1e2d2a669923
-[38;5;36m[82615cf7][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/82615cf7-bc51-4ddf-88dc-1e2d2a669923/source [39m[32m200[39m [90m172 ms - 22084[39m
-[38;5;36m[82615cf7][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/82615cf7-bc51-4ddf-88dc-1e2d2a669923/screenshot[39m [90m{}[39m
-[38;5;36m[82615cf7][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/82615cf7-bc51-4ddf-88dc-1e2d2a669923/screenshot [39m[32m200[39m [90m649 ms - 178312[39m
-[38;5;36m[82615cf7][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/82615cf7-bc51-4ddf-88dc-1e2d2a669923/source[39m [90m{}[39m
-[38;5;36m[82615cf7][0m[38;5;-65m[AndroidUiautomator2Driver@a4fa][0m Driver proxy active, passing request on via HTTP proxy
-[38;5;36m[82615cf7][0m[38;5;-65m[AndroidUiautomator2Driver@a4fa][0m Replacing sessionId ac03fd84-5215-4ded-88db-2b08fd9aa4d2 with 82615cf7-bc51-4ddf-88dc-1e2d2a669923
-[38;5;36m[82615cf7][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/82615cf7-bc51-4ddf-88dc-1e2d2a669923/source [39m[32m200[39m [90m57 ms - 9769[39m
-[38;5;36m[82615cf7][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/82615cf7-bc51-4ddf-88dc-1e2d2a669923/screenshot[39m [90m{}[39m
-[38;5;36m[82615cf7][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/82615cf7-bc51-4ddf-88dc-1e2d2a669923/screenshot [39m[32m200[39m [90m462 ms - 142296[39m
-[38;5;36m[82615cf7][0m[38;5;86m[HTTP][0m [37m-->[39m [37mDELETE[39m [37m/wd/hub/session/82615cf7-bc51-4ddf-88dc-1e2d2a669923[39m [90m{}[39m
-[38;5;36m[82615cf7][0m[38;5;150m[AppiumDriver@e1e5][0m Removing session 82615cf7-bc51-4ddf-88dc-1e2d2a669923 from our master session list
-[38;5;36m[82615cf7][0m[38;5;-65m[AndroidUiautomator2Driver@a4fa][0m Restoring hidden api policy to the device default configuration
-[38;5;36m[82615cf7][0m[38;5;86m[HTTP][0m [37m<-- DELETE /wd/hub/session/82615cf7-bc51-4ddf-88dc-1e2d2a669923 [39m[32m200[39m [90m1002 ms - 14[39m
+[38;5;42m[acfa6b41][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/acfa6b41-34f6-4511-a2ad-63b4e3b16f30/timeouts[39m [90m{"implicit":60000}[39m
+[38;5;42m[acfa6b41][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/acfa6b41-34f6-4511-a2ad-63b4e3b16f30/timeouts [39m[32m200[39m [90m4 ms - 14[39m
+[38;5;42m[acfa6b41][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/acfa6b41-34f6-4511-a2ad-63b4e3b16f30/execute/sync[39m [90m{"args":[],"script":"mobile: getSystemBars"}[39m
+[38;5;42m[acfa6b41][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/acfa6b41-34f6-4511-a2ad-63b4e3b16f30/execute/sync [39m[32m200[39m [90m73 ms - 151[39m
+[38;5;42m[acfa6b41][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/acfa6b41-34f6-4511-a2ad-63b4e3b16f30/execute/sync[39m [90m{"args":[{"appId":"com.myrx","bundleId":"com.myrx"}],"script":"mobile: activateApp"}[39m
+[38;5;42m[acfa6b41][0m[38;5;123m[BaseDriver][0m The following arguments are not known and will be ignored: bundleId
+[38;5;42m[acfa6b41][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/acfa6b41-34f6-4511-a2ad-63b4e3b16f30/execute/sync [39m[32m200[39m [90m170 ms - 14[39m
+[38;5;42m[acfa6b41][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/acfa6b41-34f6-4511-a2ad-63b4e3b16f30/source[39m [90m{}[39m
+[38;5;42m[acfa6b41][0m[38;5;-67m[AndroidUiautomator2Driver@9b2a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;42m[acfa6b41][0m[38;5;-67m[AndroidUiautomator2Driver@9b2a][0m Replacing sessionId 07d14db8-4ddf-47f9-8c79-7254d612ae12 with acfa6b41-34f6-4511-a2ad-63b4e3b16f30
+[38;5;42m[acfa6b41][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/acfa6b41-34f6-4511-a2ad-63b4e3b16f30/source [39m[32m200[39m [90m102 ms - 22808[39m
+[38;5;42m[acfa6b41][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/acfa6b41-34f6-4511-a2ad-63b4e3b16f30/screenshot[39m [90m{}[39m
+[38;5;42m[acfa6b41][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/acfa6b41-34f6-4511-a2ad-63b4e3b16f30/screenshot [39m[32m200[39m [90m450 ms - 145372[39m
+[38;5;42m[acfa6b41][0m[38;5;86m[HTTP][0m [37m-->[39m [37mDELETE[39m [37m/wd/hub/session/acfa6b41-34f6-4511-a2ad-63b4e3b16f30[39m [90m{}[39m
+[38;5;42m[acfa6b41][0m[38;5;161m[AppiumDriver@720d][0m Removing session acfa6b41-34f6-4511-a2ad-63b4e3b16f30 from our master session list
+[38;5;42m[acfa6b41][0m[38;5;-67m[AndroidUiautomator2Driver@9b2a][0m Did not get the confirmation of UiAutomator2 server session deletion. Original error: 'DELETE /' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+[38;5;42m[acfa6b41][0m[38;5;-67m[AndroidUiautomator2Driver@9b2a][0m Restoring hidden api policy to the device default configuration
+[38;5;42m[acfa6b41][0m[38;5;86m[HTTP][0m [37m<-- DELETE /wd/hub/session/acfa6b41-34f6-4511-a2ad-63b4e3b16f30 [39m[32m200[39m [90m429 ms - 14[39m
