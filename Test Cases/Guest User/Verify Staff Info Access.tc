@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
    <description></description>
-   <name>Verify Correct Login Sucessfully</name>
+   <name>Verify Staff Info Access</name>
    <tag></tag>
    <comment></comment>
    <recordOption>OTHER</recordOption>
-   <testCaseGuid>13fc9941-e8d0-46ba-b2c8-a4ef196d3e4f</testCaseGuid>
+   <testCaseGuid>b62849bd-bd4d-4677-a973-59b7c3d20f29</testCaseGuid>
 </TestCaseEntity>

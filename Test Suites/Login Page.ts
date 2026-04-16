@@ -29,7 +29,7 @@
       <guid>115f9981-b487-4900-aeaf-e8382629f65b</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/Login Page/Verify Correct Login Sucessfully</testCaseId>
+      <testCaseId>Test Cases/Login Page/Verify Correct Login Successfully</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
 </TestSuiteEntity>
