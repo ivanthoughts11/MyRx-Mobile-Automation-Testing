@@ -17,11 +17,11 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-Mobile.sendKeys(findTestObject('Login Page/android.widget.EditText - Username'), 'test123')
+Mobile.sendKeys(findTestObject('Login Page/Input Username'), 'invalidusername')
 
-Mobile.setEncryptedText(findTestObject('Login Page/android.widget.EditText - Password'), 'cvW8qx4B2o3F4VwP/kNsqA==', 0)
+Mobile.setEncryptedText(findTestObject('Login Page/Input Password'), 'vOA0cDqQbrFcFaFUEJlNrQ==', 0)
 
-Mobile.tap(findTestObject('Login Page/android.widget.TextView - LOGIN'), 0)
+Mobile.tap(findTestObject('Login Page/Login Button'), 0)
 
-Mobile.tap(findTestObject('Login Page/android.widget.TextView - OK'), 0)
+Mobile.verifyElementVisible(findTestObject('Login Page/Invalid login error'), 0)
 

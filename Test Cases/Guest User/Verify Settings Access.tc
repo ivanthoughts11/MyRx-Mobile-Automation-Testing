@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>Verify Settings Access</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>04ba9fee-f5e1-4c2d-a3c9-d23d711d1ec2</testCaseGuid>
-</TestCaseEntity>

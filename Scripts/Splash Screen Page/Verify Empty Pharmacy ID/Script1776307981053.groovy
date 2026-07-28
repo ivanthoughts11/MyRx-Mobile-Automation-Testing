@@ -17,13 +17,9 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-Mobile.startApplication('C:\\Users\\ivanb\\Downloads\\MyRx.v1.7.apk', true)
+Mobile.startApplication('C:\\Users\\ivanb\\Downloads\\app-release.v2.apk', false)
 
-Mobile.tap(findTestObject('Splash Screen/android.widget.Button - OK'), 0)
+Mobile.tap(findTestObject('Splash Screen/Submit'), 0)
 
-Mobile.tap(findTestObject('Splash Screen/android.widget.TextView - SUBMIT'), 0)
-
-Mobile.verifyElementVisible(findTestObject('Splash Screen/Empty Alert'), 0)
-
-Mobile.tap(findTestObject('Splash Screen/android.widget.Button - OK (1)'), 0)
+Mobile.verifyElementVisible(findTestObject('Splash Screen/Empty error message'), 0)
 

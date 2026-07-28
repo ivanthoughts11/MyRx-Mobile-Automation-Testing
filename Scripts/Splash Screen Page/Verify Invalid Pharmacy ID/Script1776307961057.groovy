@@ -17,11 +17,11 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-Mobile.sendKeys(findTestObject('Splash Screen/android.widget.EditText - Pharmacy ID'), '123456')
+Mobile.tap(findTestObject('Splash Screen/Pharmacy ID field'), 0)
 
-Mobile.tap(findTestObject('Splash Screen/android.widget.TextView - SUBMIT'), 0)
+Mobile.sendKeys(findTestObject('Splash Screen/Pharmacy ID field'), '1234')
 
-Mobile.verifyElementVisible(findTestObject('Splash Screen/Incorrect Alert'), 0)
+Mobile.tap(findTestObject('null'), 0)
 
-Mobile.tap(findTestObject('Splash Screen/android.widget.Button - OK (1)'), 0)
+Mobile.verifyElementVisible(findTestObject('Splash Screen/invalid pharmacy ID error'), 0)
 

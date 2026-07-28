@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify Incorrect Pharmacy ID</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6876fd4f-f746-4ece-aba3-5fb51e5d7599</testCaseGuid>
+</TestCaseEntity>

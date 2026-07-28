@@ -26,6 +26,13 @@
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
+      <guid>67aff0fd-b727-49d3-a8cf-b60d41ca37a1</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Splash Screen Page/Verify Incorrect Pharmacy ID</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+   </testCaseLink>
+   <testCaseLink>
       <guid>f591ef13-dfc1-42aa-99cb-a0e03fc1676f</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
