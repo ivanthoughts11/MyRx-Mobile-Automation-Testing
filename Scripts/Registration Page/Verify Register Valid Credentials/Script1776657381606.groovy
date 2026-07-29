@@ -17,42 +17,9 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-Mobile.startApplication('"D:\\MRx\\MyRx.v1.8.apk"', true)
+WebUI.callTestCase(findTestCase('Registration Page/Valid Credentials'), [:], FailureHandling.STOP_ON_FAILURE)
 
-Mobile.tap(findTestObject('null'), 0)
+Mobile.tap(findTestObject('Registration Page/Register Button'), 0)
 
-Mobile.sendKeys(findTestObject('null'), '0050867')
-
-Mobile.tap(findTestObject('null'), 0)
-
-Mobile.tap(findTestObject('null'), 0)
-
-Mobile.sendKeys(findTestObject('null'), 'ban')
-
-Mobile.sendKeys(findTestObject('null'), 'test')
-
-Mobile.tap(findTestObject('null'), 0)
-
-Mobile.tap(findTestObject('null'), 0)
-
-Mobile.delay(2)
-
-Mobile.swipe(500, 1000, 500, 300)
-
-Mobile.sendKeys(findTestObject('null'), '95220')
-
-Mobile.sendKeys(findTestObject('null'), 
-    'bantest')
-
-Mobile.hideKeyboard()
-
-Mobile.setEncryptedText(findTestObject('null'), 'zvJh1dmRF8DjT1PuPEuzDA==', 
-    0)
-
-Mobile.setEncryptedText(findTestObject('null'), 'zvJh1dmRF8DjT1PuPEuzDA==', 
-    0)
-
-Mobile.tap(findTestObject('null'), 0)
-
-Mobile.verifyElementVisible(findTestObject('null'), 0)
+Mobile.verifyElementVisible(findTestObject('Registration Page/Credentials Error'), 0)
 

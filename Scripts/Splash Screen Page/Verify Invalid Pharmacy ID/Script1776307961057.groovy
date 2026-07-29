@@ -21,7 +21,7 @@ Mobile.tap(findTestObject('Splash Screen/Pharmacy ID field'), 0)
 
 Mobile.sendKeys(findTestObject('Splash Screen/Pharmacy ID field'), '1234')
 
-Mobile.tap(findTestObject('null'), 0)
+Mobile.tap(findTestObject('Splash Screen/Submit'), 0)
 
 Mobile.verifyElementVisible(findTestObject('Splash Screen/invalid pharmacy ID error'), 0)
 

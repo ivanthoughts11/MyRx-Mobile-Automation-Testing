@@ -3,7 +3,7 @@
    <description></description>
    <name>Clear Password</name>
    <tag></tag>
-   <elementGuidId>00000000-0000-0000-0000-000000000000</elementGuidId>
+   <elementGuidId>307ef08a-3b2b-4e93-86a8-ec1034c0d127</elementGuidId>
    <selectorMethod>BASIC</selectorMethod>
    <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>false</useRalativeImagePath>
@@ -13,7 +13,7 @@
       <name>class</name>
       <type>Main</type>
       <value>android.widget.EditText</value>
-      <webElementGuid>4355cffd-fd78-4680-bdee-921f826133b9</webElementGuid>
+      <webElementGuid>55ce90b8-aa1b-43d2-a277-67cbb5d3b722</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -21,15 +21,15 @@
       <name>index</name>
       <type>Main</type>
       <value>1</value>
-      <webElementGuid>04e860ca-a82a-4b9e-9e97-88bdd3e1b270</webElementGuid>
+      <webElementGuid>92f55792-df6d-4715-bde4-29b86ff3f138</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
       <matchCondition>equals</matchCondition>
       <name>text</name>
       <type>Main</type>
-      <value>Testpassword123!</value>
-      <webElementGuid>1b50b0f3-bb06-4357-a082-4e167b3efd3f</webElementGuid>
+      <value>Testpass123!</value>
+      <webElementGuid>59cb3bca-2555-4b22-a06d-79861fcfcb6e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -37,7 +37,7 @@
       <name>package</name>
       <type>Main</type>
       <value>com.anonymous.NewMyRxMobile</value>
-      <webElementGuid>ad4241db-8e96-4f0b-9453-c797444fa0d1</webElementGuid>
+      <webElementGuid>4776f736-09e8-4ae4-8cb4-f3a6096ffddd</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +45,7 @@
       <name>checkable</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>b2e20254-437e-4b2e-a027-8b590c7754ac</webElementGuid>
+      <webElementGuid>0d47184f-6fe5-4941-8f51-d6fd30197969</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +53,7 @@
       <name>checked</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>ba7ddd82-5462-4e81-9996-3313ee087b63</webElementGuid>
+      <webElementGuid>1a2ee17b-56ae-49c0-a3d1-2c21480d4cf9</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -61,7 +61,7 @@
       <name>clickable</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>0e921faf-2d85-4395-bb18-79651e561077</webElementGuid>
+      <webElementGuid>76133a17-56c0-4720-92ab-8768149a41d8</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -69,7 +69,7 @@
       <name>enabled</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>1dff1b6b-cc72-4de2-af9d-316de19ba6a8</webElementGuid>
+      <webElementGuid>41918eee-5f34-4e3e-8911-7363760e5a07</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -77,7 +77,7 @@
       <name>focusable</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>aed659a0-656c-4fed-abdc-47a7b44fdd5a</webElementGuid>
+      <webElementGuid>178c7ae2-fb36-4b14-801b-43b7179697d7</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -85,7 +85,7 @@
       <name>focused</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>c9ff065b-102f-4c42-bca0-388e021ae155</webElementGuid>
+      <webElementGuid>58d81067-52bd-43fa-90eb-662d23ef5b6a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -93,7 +93,7 @@
       <name>scrollable</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>79992415-0349-4019-8b31-02aa4875881a</webElementGuid>
+      <webElementGuid>b330d6b5-0554-40ae-bfd6-67c3a4c2488f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -101,15 +101,15 @@
       <name>long-clickable</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>6c5559e2-e164-460e-ac79-75b543764651</webElementGuid>
+      <webElementGuid>af72302b-f277-43ec-b338-70bb2325dd11</webElementGuid>
    </webElementProperties>
    <webElementProperties>
-      <isSelected>false</isSelected>
+      <isSelected>true</isSelected>
       <matchCondition>equals</matchCondition>
       <name>password</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>df09518a-72e5-4cc3-9ff8-357ab4a75906</webElementGuid>
+      <webElementGuid>212c7f30-58d0-4c25-b5e1-3f33ed0cd6f5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -117,7 +117,7 @@
       <name>selected</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>9bc83eba-1e02-4954-8423-bc0ae47c603d</webElementGuid>
+      <webElementGuid>ebd4487b-3f5d-4be4-b2f0-5e10f3e807eb</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -125,7 +125,7 @@
       <name>x</name>
       <type>Main</type>
       <value>189</value>
-      <webElementGuid>37a25629-4d47-49f5-a90b-c63f69f38b32</webElementGuid>
+      <webElementGuid>2d429406-4816-464c-9e0b-bf2d4f62f10b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -133,7 +133,7 @@
       <name>y</name>
       <type>Main</type>
       <value>1370</value>
-      <webElementGuid>1b5d6336-e130-4a33-89d5-4efd660b2635</webElementGuid>
+      <webElementGuid>c857e003-7d91-4984-9102-57f640da60f4</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -141,7 +141,7 @@
       <name>width</name>
       <type>Main</type>
       <value>692</value>
-      <webElementGuid>cc9d7125-8b11-4d3a-badb-151641cc5bda</webElementGuid>
+      <webElementGuid>46c4cf46-3695-4331-bcff-475bf0988258</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -149,7 +149,7 @@
       <name>height</name>
       <type>Main</type>
       <value>123</value>
-      <webElementGuid>147cedc7-7de2-4e1c-980e-0ce18f951a29</webElementGuid>
+      <webElementGuid>4835278a-e5a6-496e-bac9-f1224fd6d070</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -157,7 +157,7 @@
       <name>a11y-focused</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>184388c4-49a6-4ede-8758-32680da0abcb</webElementGuid>
+      <webElementGuid>77cb82ce-8576-43bc-b0a7-acf2b03ac856</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -165,7 +165,7 @@
       <name>a11y-important</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>17d238bd-b17b-4871-bd8e-822e35752d95</webElementGuid>
+      <webElementGuid>66f38f6f-24b6-43e4-8f92-1eb4c2801226</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -173,7 +173,7 @@
       <name>bounds</name>
       <type>Main</type>
       <value>[189,1370][881,1493]</value>
-      <webElementGuid>eb5bd9fb-89e1-487a-81fc-79d693e57698</webElementGuid>
+      <webElementGuid>dd3a71e3-ee30-4ca4-a3f4-7ab24c23062c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -181,7 +181,7 @@
       <name>content-invalid</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>ae796e72-0496-406e-9c7d-f7e6f01284cc</webElementGuid>
+      <webElementGuid>f9ebe896-1f59-44ba-b257-0c4f7197004f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -189,7 +189,7 @@
       <name>context-clickable</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>2a28eb31-9462-48dd-b1f8-3ab0ef783fb9</webElementGuid>
+      <webElementGuid>7a331f08-b73c-4d5e-824f-55244cbd7cab</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -197,7 +197,7 @@
       <name>dismissable</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>f2b7ae66-5bcc-4a8d-9ed8-c4902d9003f7</webElementGuid>
+      <webElementGuid>c5ec23db-7dd6-43cb-9e58-8e11ab25fb29</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -205,7 +205,7 @@
       <name>displayed</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>8c1e59f7-ea5e-461e-9485-d1d92167e317</webElementGuid>
+      <webElementGuid>d29ecad1-6f92-4040-b9dd-2e22d521e318</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -213,7 +213,7 @@
       <name>drawing-order</name>
       <type>Main</type>
       <value>2</value>
-      <webElementGuid>0c98542d-1978-47fc-bd23-eade241eaad3</webElementGuid>
+      <webElementGuid>74928d51-5562-47ae-96ee-5391a757d940</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -221,7 +221,7 @@
       <name>heading</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>2a9eb1ce-fd96-4d47-835a-418e2ab9de88</webElementGuid>
+      <webElementGuid>a23b3869-92f9-493c-8683-07c073e793f5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -229,7 +229,7 @@
       <name>hint</name>
       <type>Main</type>
       <value>Password</value>
-      <webElementGuid>4e17183a-7e67-469a-b6a0-09b3a19a219c</webElementGuid>
+      <webElementGuid>f950198e-5816-4e9b-89fb-ff113081f535</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -237,7 +237,7 @@
       <name>input-type</name>
       <type>Main</type>
       <value>16385</value>
-      <webElementGuid>8beb6236-4cf4-4aba-bfe7-2aeb58279da7</webElementGuid>
+      <webElementGuid>b048e674-6c75-4043-bf5a-d77c7af8eddb</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -245,7 +245,7 @@
       <name>live-region</name>
       <type>Main</type>
       <value>0</value>
-      <webElementGuid>c8aa3a89-0699-42cd-88ff-59747c31558d</webElementGuid>
+      <webElementGuid>2c76107c-91fe-4bde-a0e5-12185e053cc1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -253,7 +253,7 @@
       <name>max-text-length</name>
       <type>Main</type>
       <value>5000</value>
-      <webElementGuid>088bfc6f-ec52-43f0-933f-206ca1080927</webElementGuid>
+      <webElementGuid>c04f0d06-28dc-4a42-b5f7-1f79d1ff193d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -261,7 +261,7 @@
       <name>multiline</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>8bdecd28-f510-4cc4-8094-3725de721450</webElementGuid>
+      <webElementGuid>1c1eb76c-0cec-4da1-8b19-0ee82ae8499f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -269,7 +269,7 @@
       <name>screen-reader-focusable</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>fd3fb4b6-eb74-4471-802e-7adbd6e8193c</webElementGuid>
+      <webElementGuid>a13ddeb7-8f9e-4ab0-ab3f-2158f87fd4a8</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -277,7 +277,7 @@
       <name>showing-hint</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>07cac822-7b2c-450d-88ce-b9b5691ea87b</webElementGuid>
+      <webElementGuid>11bbad04-ba17-4338-9a5d-428a301cbc39</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -285,7 +285,7 @@
       <name>text-entry-key</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>9af5ecf6-1d5e-474c-9a4f-8edf1510eb88</webElementGuid>
+      <webElementGuid>211d66c5-737b-4f33-8664-3f607073039c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -293,7 +293,7 @@
       <name>window-id</name>
       <type>Main</type>
       <value>525</value>
-      <webElementGuid>db43fe65-8622-41ad-bc1f-7e0067369e4a</webElementGuid>
+      <webElementGuid>027499fc-e05c-4ab2-9d8c-e878e6deedd2</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -301,12 +301,24 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//hierarchy/android.widget.FrameLayout[1]/android.widget.LinearLayout[1]/android.widget.FrameLayout[1]/android.widget.LinearLayout[1]/android.widget.FrameLayout[1]/android.widget.FrameLayout[1]/android.view.ViewGroup[1]/android.view.ViewGroup[1]/android.view.ViewGroup[1]/android.view.ViewGroup[1]/android.view.ViewGroup[1]/android.widget.ScrollView[1]/android.view.ViewGroup[1]/android.view.ViewGroup[5]/android.widget.EditText[1]</value>
-      <webElementGuid>cb849fa1-8757-486b-814a-afa701a9e2eb</webElementGuid>
+      <webElementGuid>ebb86294-ab62-4884-88e7-8050babc1b21</webElementGuid>
    </webElementProperties>
-   <locator>//*[@class = 'android.widget.EditText' and (@text = 'Testpassword123!' or . = 'Testpassword123!')]</locator>
+   <locator>//*[@class = 'android.widget.EditText' and (@text = 'Testpass123!' or . = 'Testpass123!') and @password = 'false']</locator>
    <locatorCollection>
       <entry>
-         <key>ID</key>
+         <key>ANDROID_UI_AUTOMATOR</key>
+         <value>new UiSelector().className(&quot;android.widget.EditText&quot;).text(&quot;Testpassword123!&quot;)</value>
+      </entry>
+      <entry>
+         <key>IOS_PREDICATE_STRING</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>CLASS_NAME</key>
+         <value>android.widget.EditText</value>
+      </entry>
+      <entry>
+         <key>ANDROID_VIEWTAG</key>
          <value></value>
       </entry>
       <entry>
@@ -318,7 +330,7 @@
          <value>//hierarchy/android.widget.FrameLayout[1]/android.widget.LinearLayout[1]/android.widget.FrameLayout[1]/android.widget.LinearLayout[1]/android.widget.FrameLayout[1]/android.widget.FrameLayout[1]/android.view.ViewGroup[1]/android.view.ViewGroup[1]/android.view.ViewGroup[1]/android.view.ViewGroup[1]/android.view.ViewGroup[1]/android.widget.ScrollView[1]/android.view.ViewGroup[1]/android.view.ViewGroup[5]/android.widget.EditText[1]</value>
       </entry>
       <entry>
-         <key>IMAGE</key>
+         <key>ACCESSIBILITY</key>
          <value></value>
       </entry>
       <entry>
@@ -326,32 +338,20 @@
          <value></value>
       </entry>
       <entry>
-         <key>ACCESSIBILITY</key>
-         <value></value>
-      </entry>
-      <entry>
-         <key>CLASS_NAME</key>
-         <value>android.widget.EditText</value>
-      </entry>
-      <entry>
-         <key>ANDROID_UI_AUTOMATOR</key>
-         <value>new UiSelector().className(&quot;android.widget.EditText&quot;).text(&quot;Testpassword123!&quot;)</value>
+         <key>ATTRIBUTES</key>
+         <value>//*[@class = 'android.widget.EditText' and (@text = 'Testpass123!' or . = 'Testpass123!') and @password = 'false']</value>
       </entry>
       <entry>
          <key>NAME</key>
          <value></value>
       </entry>
       <entry>
-         <key>ANDROID_VIEWTAG</key>
+         <key>IMAGE</key>
          <value></value>
       </entry>
       <entry>
-         <key>IOS_PREDICATE_STRING</key>
+         <key>ID</key>
          <value></value>
-      </entry>
-      <entry>
-         <key>ATTRIBUTES</key>
-         <value>//*[@class = 'android.widget.EditText' and (@text = 'Testpassword123!' or . = 'Testpassword123!')]</value>
       </entry>
    </locatorCollection>
    <locatorStrategy>ATTRIBUTES</locatorStrategy>

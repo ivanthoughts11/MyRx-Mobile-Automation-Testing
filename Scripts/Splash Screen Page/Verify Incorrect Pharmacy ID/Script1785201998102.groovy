@@ -21,7 +21,7 @@ Mobile.clearText(findTestObject('Splash Screen/Clear invalid Pharmacy ID'), 0)
 
 Mobile.sendKeys(findTestObject('Splash Screen/Pharmacy ID field'), '123456')
 
-Mobile.tap(findTestObject('null'), 0)
+Mobile.tap(findTestObject('Splash Screen/Submit'), 0)
 
 Mobile.verifyElementVisible(findTestObject('Splash Screen/Incorrect Alert'), 0)
 
