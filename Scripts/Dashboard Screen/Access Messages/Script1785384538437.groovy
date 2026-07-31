@@ -21,5 +21,3 @@ Mobile.tap(findTestObject('Dashboard/Messages'), 0)
 
 Mobile.verifyElementVisible(findTestObject('Messages/Verify Messages Screen'), 0)
 
-Mobile.tap(findTestObject('Dashboard/Home'), 0)
-

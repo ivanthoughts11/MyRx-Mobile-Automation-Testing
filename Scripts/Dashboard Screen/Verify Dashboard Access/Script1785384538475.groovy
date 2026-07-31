@@ -23,13 +23,21 @@ WebUI.callTestCase(findTestCase('Login Screen/Verify Correct Login Successfully'
 
 WebUI.callTestCase(findTestCase('Dashboard Screen/Access Rx Profile'), [:], FailureHandling.STOP_ON_FAILURE)
 
+Mobile.tap(findTestObject('Dashboard/Home'), 0)
+
 WebUI.callTestCase(findTestCase('Dashboard Screen/Access Notifications'), [:], FailureHandling.STOP_ON_FAILURE)
 
 WebUI.callTestCase(findTestCase('Dashboard Screen/Access Messages'), [:], FailureHandling.STOP_ON_FAILURE)
 
+Mobile.tap(findTestObject('Dashboard/Home'), 0)
+
 WebUI.callTestCase(findTestCase('Dashboard Screen/Access Staff Info'), [:], FailureHandling.STOP_ON_FAILURE)
 
+Mobile.tap(findTestObject('Dashboard/Home'), 0)
+
 WebUI.callTestCase(findTestCase('Dashboard Screen/Access Services'), [:], FailureHandling.STOP_ON_FAILURE)
+
+Mobile.tap(findTestObject('Dashboard/Home'), 0)
 
 WebUI.callTestCase(findTestCase('Dashboard Screen/Access Settings'), [:], FailureHandling.STOP_ON_FAILURE)
 

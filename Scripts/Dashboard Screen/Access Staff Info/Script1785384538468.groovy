@@ -21,5 +21,3 @@ Mobile.tap(findTestObject('Dashboard/Staff Info'), 0)
 
 Mobile.verifyElementVisible(findTestObject('Dashboard/Verify Staff Info'), 0)
 
-Mobile.tap(findTestObject('Dashboard/Home'), 0)
-
