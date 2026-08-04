@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify already sent refill request via Delivery</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ddad5f2a-0755-4ba3-a0c6-d7e57f0ea89f</testCaseGuid>
+</TestCaseEntity>

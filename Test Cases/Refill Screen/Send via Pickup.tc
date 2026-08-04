@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Send via Pickup</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4f32a9a2-2a0f-48a2-8bc2-cd3db9c164f4</testCaseGuid>
+</TestCaseEntity>

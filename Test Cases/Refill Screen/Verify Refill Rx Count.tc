@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify Refill Rx Count</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>07829fd6-7158-4368-a4bf-1b3ea29a7c81</testCaseGuid>
+</TestCaseEntity>

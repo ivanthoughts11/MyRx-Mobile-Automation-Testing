@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify already sent refill request via Pickup</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0dd9a556-d09b-43df-b3d6-bb3da8d6f72c</testCaseGuid>
+</TestCaseEntity>
